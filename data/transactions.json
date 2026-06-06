@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tx1",
+    "date": "2025-01-01",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": 1200
+  },
+  {
+    "id": "tx2",
+    "date": "2025-01-02",
+    "merchant": "Swiggy",
+    "category": "Food",
+    "amount": 450
+  }
+]
